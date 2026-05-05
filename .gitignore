@@ -1,0 +1,36 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+.pytest_cache/
+.venv/
+venv/
+*.egg-info/
+
+# OS/IDE
+.DS_Store
+.vscode/
+.idea/
+*.swp
+
+# 数据 (重要: 文件索引可能含隐私路径)
+data/
+*.db
+*.db-journal
+*.sqlite
+
+# build
+build/
+dist/
+
+# Logs
+*.log
+logs/
+
+# Env
+.env
+*.key
+
+# 扫描产出
+reports/
+*.html.backup
